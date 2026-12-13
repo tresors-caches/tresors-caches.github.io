@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tresors-caches.github.io/sitemap.xml
